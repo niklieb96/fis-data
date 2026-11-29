@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-11-29T00:12+00:00",
+ "ran_at": "2026-11-29T14:03+00:00",
  "season": 2027,
- "races_with_results": 6,
- "result_rows": 621,
+ "races_with_results": 7,
+ "result_rows": 707,
  "upcoming": [
   {
    "key": "2027_Killington_W_SL_2026-11-29",
@@ -18,7 +18,7 @@
    "venue": "Copper Mountain, CO",
    "gender": "M",
    "discipline": "GS",
-   "starters": 0
+   "starters": 66
   }
  ]
 }
