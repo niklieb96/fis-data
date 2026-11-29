@@ -1,32 +1,16 @@
 {
- "ran_at": "2026-11-28T14:00+00:00",
+ "ran_at": "2026-11-29T00:12+00:00",
  "season": 2027,
  "races_with_results": 6,
  "result_rows": 621,
  "upcoming": [
-  {
-   "key": "2027_Killington_W_GS_2026-11-28",
-   "date": "2026-11-28",
-   "venue": "Killington",
-   "gender": "W",
-   "discipline": "GS",
-   "starters": 56
-  },
   {
    "key": "2027_Killington_W_SL_2026-11-29",
    "date": "2026-11-29",
    "venue": "Killington",
    "gender": "W",
    "discipline": "SL",
-   "starters": 0
-  },
-  {
-   "key": "2027_CopperMountain,CO_M_SG_2026-11-28",
-   "date": "2026-11-28",
-   "venue": "Copper Mountain, CO",
-   "gender": "M",
-   "discipline": "SG",
-   "starters": 69
+   "starters": 62
   },
   {
    "key": "2027_CopperMountain,CO_M_GS_2026-11-29",
