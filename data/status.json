@@ -1,24 +1,16 @@
 {
- "ran_at": "2026-11-29T14:03+00:00",
+ "ran_at": "2026-11-30T01:01+00:00",
  "season": 2027,
  "races_with_results": 7,
  "result_rows": 707,
  "upcoming": [
   {
-   "key": "2027_Killington_W_SL_2026-11-29",
-   "date": "2026-11-29",
-   "venue": "Killington",
-   "gender": "W",
-   "discipline": "SL",
-   "starters": 62
-  },
-  {
-   "key": "2027_CopperMountain,CO_M_GS_2026-11-29",
-   "date": "2026-11-29",
-   "venue": "Copper Mountain, CO",
+   "key": "2027_BeaverCreek_M_DH_2026-12-03",
+   "date": "2026-12-03",
+   "venue": "Beaver Creek",
    "gender": "M",
-   "discipline": "GS",
-   "starters": 66
+   "discipline": "DH",
+   "starters": 0
   }
  ]
 }
