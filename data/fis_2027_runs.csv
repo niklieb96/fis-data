@@ -706,3 +706,189 @@ event_id,run_id,season,venue,gender,discipline,run_type,run_no,skier,bib,brand,t
 2027_Killington_W_GS,2027_Killington_W_GS_r2,2027,Killington,W,GS,race,2,35222 BARUZZI FARRIOL Francesca,37,Rossignol,64.65,9.261450059151604,0,2026-11-28,131583
 2027_Killington_W_GS,2027_Killington_W_GS_r2,2027,Killington,W,GS,race,2,426486 SYLVESTER-DAVIK Madeleine,28,Atomic,,,1,2026-11-28,131583
 2027_Killington_W_GS,2027_Killington_W_GS_r2,2027,Killington,W,GS,race,2,56416 SCHEIB Julia,3,Rossignol,,,1,2026-11-28,131583
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54027 BRENNSTEINER Stefan,3,Fischer,68.35,0.0,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422729 PINHEIRO BRAATHEN Lucas,4,Atomic,68.68,0.4828090709583212,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,60261 MAES Sam,9,Voelkl,68.76,0.5998536942209376,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,202883 GRAMMEL Anton,18,Head,69.06,1.0387710314557543,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54630 STURM Joshua,22,Atomic,69.44,1.5947329919531872,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,512269 ODERMATT Marco,2,Stoeckli,69.49,1.6678858814923199,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,202829 GRATZ Fabian,8,Fischer,69.6,1.82882223847842,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,512182 MEILLARD Loic,7,Rossignol,69.63,1.8727139722019037,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54445 HAASER Raphael,15,Atomic,69.67,1.9312362838332224,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6293171 VINATZER Alex,16,Atomic,69.86,2.2092172640819387,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,202597 SCHMID Alexander,26,Head,69.87,2.2238478419897736,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6532084 RADAMUS River,10,Rossignol,69.93,2.3116313094367413,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54320 SCHWARZ Marco,1,Atomic,69.99,2.3994147768836878,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,511983 AERNI Luca,17,Fischer,69.99,2.3994147768836878,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,511638 TUMLER Thomas,11,Stoeckli,70.02,2.443306510607172,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6190628 ANGUENOT Leo,13,Rossignol,70.02,2.443306510607172,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,502433 HANSSON William,35,Rossignol,70.11,2.574981711777623,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422304 KRISTOFFERSEN Henrik,5,Head,70.18,2.6773957571324254,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,561244 KRANJEC Zan,14,Nordica,70.25,2.7798098024872067,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,202909 STOCKINGER Jonas,28,Voelkl,70.39,2.9846378931967905,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6191334 ELEZI CANNAFERINA Alban,23,Rossignol,70.43,3.0431602048281094,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6190876 ORECCHIONI Diego,60,Rossignol,70.58,3.2626188734455073,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6191539 VITALE Flavio,30,Head,70.62,3.3211411850768258,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,20398 VERDU Joan,27,Van Deer,70.82,3.6137527432333565,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6293775 DELLA VITE Filippo,33,Rossignol,70.9,3.7307973664959935,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,380335 ZUBCIC Filip,19,Nordica,70.95,3.8039502560351264,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6190793 PARAND Loevan,37,Head,71.01,3.8917337234820937,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6293831 FRANZONI Giovanni,31,Rossignol,71.08,3.9941477688368754,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422803 SOLBERG Eirik Hystad,24,Van Deer,71.26,4.257498171177778,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422507 HAUGAN Timon,12,Van Deer,71.26,4.257498171177778,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,990048 BORSOTTI Giovanni,29,Rossignol,71.3,4.316020482809075,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54359 FEURSTEIN Patrick,21,Rossignol,71.31,4.33065106071691,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,511852 CAVIEZEL Gino,25,Atomic,71.38,4.433065106071692,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,221675 CARRICK-SMITH Freddy,48,Dynastar,71.4,4.462326261887362,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422873 GRAHL-MADSEN Hans,40,Van Deer,71.44,4.520848573518659,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54628 FEURSTEIN Lukas,46,Head,71.45,4.535479151426494,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,194935 FAVROT Thibaut,20,Dynastar,71.46000000000001,4.550109729334329,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,502617 AX SWARTZ Fabian,36,Van Deer,71.56,4.696415508412595,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,492542 AUBERT SERRACANTA Aleix,43,Van Deer,71.63,4.7988295537673755,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6532790 NELSON Isaiah,42,Rossignol,71.8,5.0475493782004435,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,180919 HALLBERG Eduard,54,Fischer,71.88,5.16459400146306,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,492192 ORTEGA FORNESA Albert,45,Rossignol,71.89,5.179224579370895,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6293857 TALACCI Simon,53,Salomon,71.9,5.19385515727873,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,54368 BORGNAES Christian,38,Salomon,71.94,5.252377468910027,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422899 SANDVIK Oscar Andreas,32,Rossignol,71.99,5.32553035844916,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,203114 AMMAN Hannes,55,Rossignol,72.03,5.384052670080479,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,103729 READ Erik,56,Atomic,72.03999999999999,5.398683247988292,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6190875 FAVRE Guerlain,52,Salomon,72.06,5.427944403803962,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,990116 DE ALIPRANDINI Luca,47,Salomon,72.08,5.457205559619611,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6533248 SARCHETT Ryder,34,Dynastar,72.51,6.086320409656198,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,430783 HABDAS Piotr,59,Fischer,72.69,6.349670811997079,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6531928 KENNEY Patrick,58,Head,73.18,7.066569129480634,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6533101 UNKOVSKOY Nicholas,63,,73.2,7.095830285296282,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,30488 GRAVIER Tiziano,65,Head,73.81,7.988295537673751,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,30560 QUINTERO Nicolas,66,,74.94,9.641550841258235,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,700830 ZAMPA Adam,64,Salomon,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6533230 PUCKETT Cooper,62,Head,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6533316 BIGATEL Justin,61,,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,390044 LAINE Tormis,57,Van Deer,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,780023 DRUKAROV Andrej,51,Van Deer,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,700879 ZAMPA Andreas,50,Salomon,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,512588 HAECHLER Lenz,44,Stoeckli,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,6532354 GILE Bridger,41,Head,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,512424 JANUTIN Fadri,39,Fischer,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r1",2027,"Copper Mountain, CO",M,GS,race,1,422732 MCGRATH Atle Lie,6,Head,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6191539 VITALE Flavio,30,Head,71.17,0.0,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6191334 ELEZI CANNAFERINA Alban,23,Rossignol,71.33,0.2248138260502973,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,422803 SOLBERG Eirik Hystad,24,Van Deer,71.36,0.2669664184347305,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,422507 HAUGAN Timon,12,Van Deer,71.57,0.5620345651257432,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6190876 ORECCHIONI Diego,60,Rossignol,71.78,0.8571027118167759,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,561244 KRANJEC Zan,14,Nordica,71.89,1.0116622172263579,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,54320 SCHWARZ Marco,1,Atomic,71.97,1.1240691302515065,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,502433 HANSSON William,35,Rossignol,72.06,1.2505269074048062,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,20398 VERDU Joan,27,Van Deer,72.15,1.376984684558106,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,202597 SCHMID Alexander,26,Head,72.27,1.5455950540958188,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,54630 STURM Joshua,22,Atomic,72.28,1.55964591822397,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,380335 ZUBCIC Filip,19,Nordica,72.28,1.55964591822397,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,511983 AERNI Luca,17,Fischer,72.3,1.587747646480252,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,422729 PINHEIRO BRAATHEN Lucas,4,Atomic,72.33,1.6299002388646853,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,422304 KRISTOFFERSEN Henrik,5,Head,72.39,1.7142054236335518,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6293775 DELLA VITE Filippo,33,Rossignol,72.39,1.7142054236335518,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,512269 ODERMATT Marco,2,Stoeckli,72.48,1.8406632007868515,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,202883 GRAMMEL Anton,18,Head,72.49,1.8547140649149827,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6190793 PARAND Loevan,37,Head,72.51,1.8828157931712848,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6293171 VINATZER Alex,16,Atomic,72.52,1.896866657299416,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,511638 TUMLER Thomas,11,Stoeckli,72.52,1.896866657299416,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,202909 STOCKINGER Jonas,28,Voelkl,72.52,1.896866657299416,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6532084 RADAMUS River,10,Rossignol,72.56,1.9530701138120001,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,202829 GRATZ Fabian,8,Fischer,72.7,2.1497822116060155,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,54027 BRENNSTEINER Stefan,3,Fischer,72.8,2.290290852887446,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,54445 HAASER Raphael,15,Atomic,73.15,2.782071097372494,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,512182 MEILLARD Loic,7,Rossignol,73.21000000000001,2.8663762821413603,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6293831 FRANZONI Giovanni,31,Rossignol,73.73,3.5970212168048366,0,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,6190628 ANGUENOT Leo,13,Rossignol,,,1,2026-11-29,131698
+"2027_CopperMountain,CO_M_GS","2027_CopperMountain,CO_M_GS_r2",2027,"Copper Mountain, CO",M,GS,race,2,60261 MAES Sam,9,Voelkl,,,1,2026-11-29,131698
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6535237 SHIFFRIN Mikaela,1,Atomic,50.5,0.0,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,56315 TRUPPE Katharina,2,Voelkl,50.67,0.33663366336634,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516562 RAST Camille,5,Head,50.68,0.35643564356435586,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,805009 COLTURI Lara,6,Head,50.77,0.5346534653465408,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,506146 SWENN LARSSON Anna,3,Head,51.41,1.8019801980197951,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,506399 HECTOR Sara,10,Head,51.59,2.158415841584165,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,198164 CHEVRIER Marion,15,Atomic,51.93,2.831683168316831,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,507109 ARONSSON ELFMAN Hanna,17,Rossignol,52.07,3.1089108910891095,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,385116 LJUTIC Zrinka,16,Atomic,52.11,3.188118811881187,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516280 HOLDENER Wendy,4,Head,52.16,3.2871287128712803,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,555072 GERMANE Dzenifera,12,Head,52.25,3.4653465346534653,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,507325 OEHLUND Cornelia,9,Head,52.36,3.683168316831682,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,198253 MCFARLANE Caitlin,18,Rossignol,52.44,3.841584158415837,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,539909 MOLTZAN Paula,8,Van Deer,52.57,4.0990099009901,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,507168 AICHER Emma,7,Head,52.59,4.138613861386145,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,206355 DUERR Lena,14,Head,52.81,4.574257425742578,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6295075 DELLA MEA Lara,11,Fischer,52.87,4.693069306930688,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,198176 LAMURE Marie,20,Rossignol,52.89,4.732673267326734,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6536392 HURT A J,23,Head,52.95,4.851485148514857,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516553 CHRISTEN Eliane,21,Head,53.39,5.722772277227724,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6295165 ROSSETTI Marta,30,Head,53.48,5.900990099009894,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,56664 FALCH Natalie,27,Rossignol,53.56,6.059405940594064,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516619 HOEPLI Aline,25,Head,53.58,6.0990099009900955,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6536171 HENSIEN Katie,36,Rossignol,53.58,6.0990099009900955,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,565491 DVORNIK Neja,19,Rossignol,53.59,6.118811881188125,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,107747 SMART Amelia,44,Atomic,53.71,6.3564356435643585,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,56550 HOERHAGER Lisa,26,Atomic,53.81,6.554455445544559,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6295835 PAZZAGLIA Alice,37,Rossignol,54.26,7.445544554455441,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,198215 POGNEAUX Chiara,50,Rossignol,54.27,7.465346534653472,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,56392 GRITSCH Franziska,39,Atomic,54.4,7.722772277227721,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,45423 HOFFMAN Madison,29,Rossignol,54.44,7.801980198019797,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6296281 MONDINELLI Emilia,41,Salomon,54.49,7.900990099009905,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,108336 LAMONTAGNE Justine,53,Rossignol,54.57,8.05940594059406,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,107427 ST-GERMAIN Laurence,22,Rossignol,54.63,8.178217821782182,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516631 EGLOFF Selina,48,Rossignol,54.67,8.257425742574261,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,198177 BRECHE Clarisse,31,Rossignol,54.7,8.316831683168322,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,25218 MIJARES RUF Carla,54,Head,54.71,8.336633663366339,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,565488 TOMSIC Nika,45,Head,54.8,8.51485148514851,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6535773 O'BRIEN Nina,43,Rossignol,54.98,8.871287128712865,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6297347 TROCKER Anna,34,Salomon,55.04,8.990099009900987,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6296075 SOLA Beatrice,47,Rossignol,55.2,9.306930693069313,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516504 DANIOTH Aline,55,Head,55.25,9.405940594059405,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,426100 HOLTMANN Mina Fuerst,57,Atomic,55.26,9.425742574257422,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,307813 MAEDA Chisaki,46,,55.35,9.603960396039605,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,516530 GOOD Nicole,59,Voelkl,55.48,9.861386138613854,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6537779 HUNT Annika,58,Rossignol,55.48,9.861386138613854,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,35222 BARUZZI FARRIOL Francesca,38,Rossignol,55.55,9.999999999999995,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6537254 MORITZ Liv,42,Fischer,55.65,10.198019801980196,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,108095 ALEXANDER Kiki,51,Rossignol,56.42,11.722772277227728,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6537468 BOCOCK Elisabeth,62,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,45439 MAHON Sophie,61,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,405172 WESTHOFF Bianca Bakke,60,Atomic,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,355061 HILZINGER Jessica,56,Head,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,385096 POPOVIC Leona,52,Voelkl,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,108075 BENNETT Sarah,40,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6296299 VALLERIANI Giulia,35,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6537255 MORITZ Kjersti,33,Fischer,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,6538147 GROSDIDIER Logan,32,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,155728 DUBOVSKA Martina,28,Kaestle,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,299699 PETERLINI Martina,24,Head,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r1,2027,Killington,W,SL,race,1,56253 HUBER Katharina,13,Voelkl,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,56392 GRITSCH Franziska,39,Atomic,49.72,0.0,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,565491 DVORNIK Neja,19,Rossignol,49.75,0.06033789219630156,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,507168 AICHER Emma,7,Head,49.86,0.2815768302493978,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6536392 HURT A J,23,Head,49.91,0.38213998390989085,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,56550 HOERHAGER Lisa,26,Atomic,49.91,0.38213998390989085,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198176 LAMURE Marie,20,Rossignol,49.99,0.5430410297666998,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,516553 CHRISTEN Eliane,21,Head,50.01,0.5832662912308914,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,107747 SMART Amelia,44,Atomic,50.03,0.6234915526950972,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,516619 HOEPLI Aline,25,Head,50.05,0.6637168141592886,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,516562 RAST Camille,5,Head,50.25,1.0659694288012895,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,805009 COLTURI Lara,6,Head,50.25,1.0659694288012895,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,507109 ARONSSON ELFMAN Hanna,17,Rossignol,50.28,1.1263073209975911,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6295165 ROSSETTI Marta,30,Head,50.3,1.1665325824617827,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6536171 HENSIEN Katie,36,Rossignol,50.31,1.1866452131938927,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,539909 MOLTZAN Paula,8,Van Deer,50.39,1.3475462590506873,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6295075 DELLA MEA Lara,11,Fischer,50.46,1.4883346741753862,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6295835 PAZZAGLIA Alice,37,Rossignol,50.47,1.508447304907482,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,506399 HECTOR Sara,10,Head,50.76,2.0917135961383733,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,56664 FALCH Natalie,27,Rossignol,50.98,2.5341914722445655,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,6535237 SHIFFRIN Mikaela,1,Atomic,51.02,2.614641995172977,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,507325 OEHLUND Cornelia,9,Head,51.1,2.775543041029772,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,56315 TRUPPE Katharina,2,Voelkl,51.13,2.8358809332260733,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198164 CHEVRIER Marion,15,Atomic,51.23,3.0370072405470596,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,506146 SWENN LARSSON Anna,3,Head,51.25,3.0772325020112654,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,385116 LJUTIC Zrinka,16,Atomic,51.4,3.378921962992759,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,555072 GERMANE Dzenifera,12,Head,51.59,3.761061946902664,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,206355 DUERR Lena,14,Head,51.79,4.1633145615446505,0,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198215 POGNEAUX Chiara,50,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198253 MCFARLANE Caitlin,18,Rossignol,,,1,2026-11-29,131584
+2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,516280 HOLDENER Wendy,4,Head,,,1,2026-11-29,131584
