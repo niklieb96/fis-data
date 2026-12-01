@@ -892,3 +892,74 @@ event_id,run_id,season,venue,gender,discipline,run_type,run_no,skier,bib,brand,t
 2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198215 POGNEAUX Chiara,50,Rossignol,,,1,2026-11-29,131584
 2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,198253 MCFARLANE Caitlin,18,Rossignol,,,1,2026-11-29,131584
 2027_Killington_W_SL,2027_Killington_W_SL_r2,2027,Killington,W,SL,race,2,516280 HOLDENER Wendy,4,Head,,,1,2026-11-29,131584
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512408 MONNEY Alexis,7,Stoeckli,101.86,0.0,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,53980 KRIECHMAYR Vincent,13,Head,102.14,0.2748870999410967,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6530319 COCHRAN-SIEGLE Ryan,11,Head,102.16,0.29452189279402824,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512471 VON ALLMEN Franjo,10,Head,102.52000000000001,0.6479481641468788,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512269 ODERMATT Marco,15,Stoeckli,102.74000000000001,0.8639308855291672,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6293831 FRANZONI Giovanni,9,Rossignol,102.77000000000001,0.8933830748085714,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54445 HAASER Raphael,16,Atomic,102.86,0.98173964264677,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512038 ROGENTIN Stefan,1,Fischer,103.0,1.1191831926173184,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,53975 HEMETSBERGER Daniel,2,Fischer,103.21000000000001,1.325348517573148,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,194858 ALLEGRE Nils,8,Salomon,103.25,1.364618103279011,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,104537 ALEXANDER Cameron,5,Rossignol,103.25,1.364618103279011,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512588 HAECHLER Lenz,52,Stoeckli,103.28999999999999,1.403887688984874,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,194873 SARRAZIN Cyprien,12,Rossignol,103.32,1.4333398782642781,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6293445 ALLIOD Benjamin Jacques,17,Rossignol,103.52000000000001,1.6296878067936489,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,501987 MONSEN Felix,34,Atomic,103.53,1.6395052032201076,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512228 KOHLER Marco,45,Stoeckli,103.57,1.6787747889259708,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6531444 ARVIDSSON Erik,38,Head,103.58,1.6885921853524435,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,194298 GIEZENDANNER Blaise,48,Atomic,103.68,1.7867661496171288,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,104272 SEGER Brodie,60,Atomic,103.72999999999999,1.8358531317494506,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512281 ROESTI Lars,25,Stoeckli,103.72999999999999,1.8358531317494506,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,511896 MURISIER Justin,19,Kaestle,103.77000000000001,1.8751227174553415,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,990081 CASSE Mattia,20,Rossignol,103.83,1.934027096014136,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6291625 SCHIEDER Florian,14,Atomic,104.00999999999999,2.1107402316905475,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54320 SCHWARZ Marco,31,Atomic,104.03,2.130375024543493,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,104468 READ Jeffrey,61,Atomic,104.15,2.2481837816611097,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6532123 NEGOMIR Kyle,24,,104.21000000000001,2.307088160219918,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,291459 PARIS Dominik,6,Nordica,104.22999999999999,2.3267229530728355,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512303 BOISSET Arnaud,49,Salomon,104.25999999999999,2.3561751423522397,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6190176 BAILET Matthieu,57,Head,104.27000000000001,2.3659925387787264,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,104531 CRAWFORD James,29,Head,104.28999999999999,2.385627331631644,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6530104 BENNETT Bryce,50,Fischer,104.33,2.424896917337521,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,422707 MOELLER Fredrik,69,Atomic,104.41,2.503436088749261,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54733 WIESER Vincent,63,Salomon,104.45,2.5427056744551377,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512410 ZULAUF Gael,44,Fischer,104.53999999999999,2.6310622422933365,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,561310 HROBAT Miha,4,Atomic,104.56,2.650697035146282,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,561255 CATER Martin,26,Rossignol,104.72999999999999,2.817592774396221,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,422310 SEJERSTED Adrian Smiseth,18,Atomic,104.75999999999999,2.847044963675625,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512694 MANSER Sandro,36,Atomic,104.77000000000001,2.8568623601021117,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,151238 ZABYSTRAN Jan,40,Kaestle,104.83,2.915766738660906,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,194167 MUZATON Maxence,3,Rossignol,104.93,3.0139407029255914,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54481 TRANINGER Manuel,53,Atomic,105.03,3.1121146671902626,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512549 HILTBRAND Livio,39,Fischer,105.14,3.220106027881407,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6531520 MORSE Sam,54,Fischer,105.22999999999999,3.3084625957196057,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6292783 MOLTENI Nicolo,41,Head,105.28999999999999,3.367366974278414,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6290845 BOSCA Guglielmo,62,Head,105.35,3.4262713528372224,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6294207 ABBRUZZESE Marco,59,Head,105.38,3.4557235421166266,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54628 FEURSTEIN Lukas,71,Head,105.5,3.5735322992342438,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6100011 LESSARD Raphael,65,Head,105.50999999999999,3.5833496956607025,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,930024 MAPLE Wiley,42,Atomic,105.59,3.6618888670724563,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54371 BABINSKY Stefan,30,Head,105.6,3.671706263498915,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6190179 ALPHAND Nils,21,Head,105.64,3.710975849204792,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6191334 ELEZI CANNAFERINA Alban,64,Rossignol,105.65,3.7207932456312647,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,203096 VOGT Luis,27,Rossignol,105.77000000000001,3.8386020027488814,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54438 PLOIER Andreas,55,Fischer,105.82,3.8876889848812035,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,561397 NARALOCNIK Nejc,33,Atomic,105.96000000000001,4.025132534851766,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,293006 INNERHOFER Christof,28,Head,105.96000000000001,4.025132534851766,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6294638 PERATHONER Max,43,Salomon,106.1,4.1625760848223,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6191134 GAMEL SEIGNEUR Charles,47,Salomon,106.2,4.260750049086986,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,202762 JOCHER Simon,51,Head,106.4,4.457097977616343,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6190459 ALPHAND Sam,56,Rossignol,106.49000000000001,4.545454545454555,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54538 RIESER Stefan,46,Atomic,106.69,4.741802473983898,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6190556 CAILLOT Ken,37,Atomic,106.82,4.869428627527974,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,203243 ROESLE Felix,35,Rossignol,107.43,5.468289809542516,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6294868 BERNARDI Gregorio,58,Rossignol,107.78999999999999,5.82171608089534,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6532790 NELSON Isaiah,68,Rossignol,108.02000000000001,6.047516198704115,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,390041 LUIK Juhan,70,Nordica,108.39,6.41075986648341,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54609 EICHBERGER Stefan,23,Head,358.05,251.51187904967603,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,54678 BACHLER Fabian,67,Atomic,685.69,573.1690555664638,0,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,30488 GRAVIER Tiziano,72,Head,,,1,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,6190726 FRESQUET Adrien,66,Head,,,1,2026-12-01,131700
+2027_BeaverCreek_M_DH_training,2027_BeaverCreek_M_DH_training_t1,2027,Beaver Creek,M,DH,training,1,512527 MIGGIANO Alessio,22,Head,,,1,2026-12-01,131700
