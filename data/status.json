@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-02T15:25+00:00",
+ "ran_at": "2026-12-03T04:47+00:00",
  "season": 2027,
  "races_with_results": 9,
- "result_rows": 964,
+ "result_rows": 1033,
  "upcoming": [
   {
    "key": "2027_BeaverCreek_M_DH_2026-12-03",
@@ -10,7 +10,7 @@
    "venue": "Beaver Creek",
    "gender": "M",
    "discipline": "DH",
-   "starters": 0
+   "starters": 59
   },
   {
    "key": "2027_BeaverCreek_M_DH_2026-12-04",
@@ -26,6 +26,14 @@
    "venue": "Beaver Creek",
    "gender": "M",
    "discipline": "SG",
+   "starters": 0
+  },
+  {
+   "key": "2027_BeaverCreek_M_GS_2026-12-06",
+   "date": "2026-12-06",
+   "venue": "Beaver Creek",
+   "gender": "M",
+   "discipline": "GS",
    "starters": 0
   }
  ]
