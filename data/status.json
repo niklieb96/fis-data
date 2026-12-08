@@ -1,7 +1,16 @@
 {
- "ran_at": "2026-12-07T16:48+00:00",
+ "ran_at": "2026-12-08T06:20+00:00",
  "season": 2027,
  "races_with_results": 12,
  "result_rows": 1246,
- "upcoming": []
+ "upcoming": [
+  {
+   "key": "2027_BeaverCreek_W_DH_2026-12-11",
+   "date": "2026-12-11",
+   "venue": "Beaver Creek",
+   "gender": "W",
+   "discipline": "DH",
+   "starters": 0
+  }
+ ]
 }
