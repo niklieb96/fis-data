@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-09T18:46+00:00",
+ "ran_at": "2026-12-10T08:01+00:00",
  "season": 2027,
  "races_with_results": 12,
- "result_rows": 1246,
+ "result_rows": 1297,
  "upcoming": [
   {
    "key": "2027_BeaverCreek_W_DH_2026-12-11",
@@ -21,11 +21,27 @@
    "starters": 0
   },
   {
+   "key": "2027_BeaverCreek_W_SG_2026-12-13",
+   "date": "2026-12-13",
+   "venue": "Beaver Creek",
+   "gender": "W",
+   "discipline": "SG",
+   "starters": 0
+  },
+  {
    "key": "2027_Vald'Isere_M_GS_2026-12-12",
    "date": "2026-12-12",
    "venue": "Val d'Isere",
    "gender": "M",
    "discipline": "GS",
+   "starters": 0
+  },
+  {
+   "key": "2027_Vald'Isere_M_SL_2026-12-13",
+   "date": "2026-12-13",
+   "venue": "Val d'Isere",
+   "gender": "M",
+   "discipline": "SL",
    "starters": 0
   }
  ]
