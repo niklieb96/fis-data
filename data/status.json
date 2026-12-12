@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T10:00+00:00",
+ "ran_at": "2026-12-12T20:33+00:00",
  "season": 2027,
  "races_with_results": 13,
  "result_rows": 1395,
@@ -34,7 +34,7 @@
    "venue": "Val d'Isere",
    "gender": "M",
    "discipline": "SL",
-   "starters": 0
+   "starters": 74
   }
  ]
 }
