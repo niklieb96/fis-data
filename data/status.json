@@ -1,24 +1,16 @@
 {
- "ran_at": "2026-12-13T19:49+00:00",
+ "ran_at": "2026-12-14T08:26+00:00",
  "season": 2027,
- "races_with_results": 15,
- "result_rows": 1539,
+ "races_with_results": 17,
+ "result_rows": 1694,
  "upcoming": [
   {
-   "key": "2027_BeaverCreek_W_SG_2026-12-13",
-   "date": "2026-12-13",
-   "venue": "Beaver Creek",
-   "gender": "W",
-   "discipline": "SG",
-   "starters": 53
-  },
-  {
-   "key": "2027_Vald'Isere_M_SL_2026-12-13",
-   "date": "2026-12-13",
-   "venue": "Val d'Isere",
+   "key": "2027_ValGardena-GroedenSuedtirol_M_DH_2026-12-17",
+   "date": "2026-12-17",
+   "venue": "Val Gardena-Groeden Suedtirol",
    "gender": "M",
-   "discipline": "SL",
-   "starters": 74
+   "discipline": "DH",
+   "starters": 0
   }
  ]
 }
