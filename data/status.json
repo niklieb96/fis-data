@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-15T14:33+00:00",
+ "ran_at": "2026-12-16T00:59+00:00",
  "season": 2027,
  "races_with_results": 17,
  "result_rows": 1768,
@@ -21,8 +21,24 @@
    "starters": 0
   },
   {
+   "key": "2027_ValGardena-GroedenSuedtirol_M_DH_2026-12-19",
+   "date": "2026-12-19",
+   "venue": "Val Gardena-Groeden Suedtirol",
+   "gender": "M",
+   "discipline": "DH",
+   "starters": 0
+  },
+  {
    "key": "2027_St.Moritz_W_SG_2026-12-18",
    "date": "2026-12-18",
+   "venue": "St. Moritz",
+   "gender": "W",
+   "discipline": "SG",
+   "starters": 0
+  },
+  {
+   "key": "2027_St.Moritz_W_SG_2026-12-19",
+   "date": "2026-12-19",
    "venue": "St. Moritz",
    "gender": "W",
    "discipline": "SG",
