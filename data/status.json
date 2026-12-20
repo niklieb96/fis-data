@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-20T10:42+00:00",
+ "ran_at": "2026-12-20T22:03+00:00",
  "season": 2027,
  "races_with_results": 19,
  "result_rows": 1933,
@@ -18,7 +18,7 @@
    "venue": "Alta Badia",
    "gender": "M",
    "discipline": "SL",
-   "starters": 0
+   "starters": 77
   },
   {
    "key": "2027_Courchevel_W_SL_2026-12-22",
