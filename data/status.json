@@ -1,17 +1,9 @@
 {
- "ran_at": "2026-12-19T21:49+00:00",
+ "ran_at": "2026-12-20T10:42+00:00",
  "season": 2027,
  "races_with_results": 19,
  "result_rows": 1933,
  "upcoming": [
-  {
-   "key": "2027_St.Moritz_W_GS_2026-12-20",
-   "date": "2026-12-20",
-   "venue": "St. Moritz",
-   "gender": "W",
-   "discipline": "GS",
-   "starters": 65
-  },
   {
    "key": "2027_AltaBadia_M_GS_2026-12-20",
    "date": "2026-12-20",
@@ -33,6 +25,14 @@
    "date": "2026-12-22",
    "venue": "Courchevel",
    "gender": "W",
+   "discipline": "SL",
+   "starters": 0
+  },
+  {
+   "key": "2027_MadonnadiCampiglio_M_SL_2026-12-23",
+   "date": "2026-12-23",
+   "venue": "Madonna di Campiglio",
+   "gender": "M",
    "discipline": "SL",
    "starters": 0
   }
