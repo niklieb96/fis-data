@@ -1,17 +1,9 @@
 {
- "ran_at": "2026-12-20T22:03+00:00",
+ "ran_at": "2026-12-21T12:49+00:00",
  "season": 2027,
- "races_with_results": 19,
- "result_rows": 1933,
+ "races_with_results": 20,
+ "result_rows": 2032,
  "upcoming": [
-  {
-   "key": "2027_AltaBadia_M_GS_2026-12-20",
-   "date": "2026-12-20",
-   "venue": "Alta Badia",
-   "gender": "M",
-   "discipline": "GS",
-   "starters": 70
-  },
   {
    "key": "2027_AltaBadia_M_SL_2026-12-21",
    "date": "2026-12-21",
