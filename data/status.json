@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-22T12:31+00:00",
+ "ran_at": "2026-12-22T23:38+00:00",
  "season": 2027,
  "races_with_results": 21,
  "result_rows": 2139,
@@ -18,7 +18,7 @@
    "venue": "Madonna di Campiglio",
    "gender": "M",
    "discipline": "SL",
-   "starters": 0
+   "starters": 75
   }
  ]
 }
