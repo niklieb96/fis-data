@@ -2244,3 +2244,108 @@ event_id,run_id,season,venue,gender,discipline,run_type,run_no,skier,bib,brand,t
 2027_Courchevel_W_SL,2027_Courchevel_W_SL_r2,2027,Courchevel,W,SL,race,2,516619 HOEPLI Aline,24,Head,,,1,2026-12-22,131607
 2027_Courchevel_W_SL,2027_Courchevel_W_SL_r2,2027,Courchevel,W,SL,race,2,507325 OEHLUND Cornelia,14,Head,,,1,2026-12-22,131607
 2027_Courchevel_W_SL,2027_Courchevel_W_SL_r2,2027,Courchevel,W,SL,race,2,507109 ARONSSON ELFMAN Hanna,13,Rossignol,,,1,2026-12-22,131607
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6190543 RASSAT Paco,6,Head,48.78,0.0,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422729 PINHEIRO BRAATHEN Lucas,4,Atomic,49.11,0.6765067650676472,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,502617 AX SWARTZ Fabian,10,Van Deer,49.77,2.029520295202956,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422899 SANDVIK Oscar Andreas,21,Rossignol,49.84,2.173021730217307,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6191340 AZZOLIN Antoine,32,Dynastar,49.84,2.173021730217307,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,512203 NEF Tanguy,11,Atomic,49.87,2.2345223452234446,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6190403 NOEL Clement,2,Dynastar,49.94,2.3780237802377955,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,512182 MEILLARD Loic,3,Rossignol,49.96,2.4190241902419016,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422304 KRISTOFFERSEN Henrik,1,Head,49.98,2.4600246002459936,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,502433 HANSSON William,45,Rossignol,50.0,2.5010250102501,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422732 MCGRATH Atle Lie,5,Head,50.04,2.5830258302582982,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,221223 MAJOR Billy,28,Head,50.15,2.8085280852808476,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54630 STURM Joshua,20,Atomic,50.16,2.8290282902828934,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6191203 AULNETTE Auguste,23,Salomon,50.18,2.870028700287,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54444 GSTREIN Fabio,15,Atomic,50.2,2.9110291102911066,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54093 STROLZ Johannes,24,Head,50.24,2.9930299302993046,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6532163 SEYMOUR Jett,30,Atomic,50.25,3.013530135301351,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6293776 PIZIO Alessandro,50,,50.36,3.2390323903239,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,92720 POPOV Albert,22,Nordica,50.49,3.5055350553505553,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54447 RUELAND Simon,31,Fischer,50.5,3.526035260352601,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6532592 RITCHIE Benjamin,33,Head,50.66,3.8540385403853943,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6533474 PALAMARAS Nickco,52,Atomic,50.73,3.997539975399745,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6190558 AMIEZ Steven,16,Rossignol,50.73,3.997539975399745,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6293171 VINATZER Alex,8,Atomic,50.78,4.100041000410004,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54170 MATT Michael,12,Blizzard,50.78,4.100041000410004,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,511996 YULE Daniel,17,Atomic,50.83,4.202542025420248,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,193967 MUFFAT-JEANDET Victor,14,Salomon,50.89,4.325543255432553,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,202451 STRASSER Linus,9,Head,50.94,4.428044280442798,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,512466 MAECHLER Reto,63,Head,50.99,4.530545305453056,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,60253 MARCHANT Armand,13,Head,51.03,4.612546125461255,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,502015 JAKOBSEN Kristoffer,38,Fischer,51.06,4.674046740467407,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,511983 AERNI Luca,48,Fischer,51.11,4.776547765477651,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6293764 SACCARDI Tommaso,36,Nordica,51.13,4.8175481754817575,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,380377 KOLEGA Samuel,19,Rossignol,51.15,4.85854858548585,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6293252 KASTLUNGER Tobias,49,Head,51.18,4.920049200492002,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422766 STEEN OLSEN Alexander,25,Rossignol,51.19,4.940549405494048,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6191539 VITALE Flavio,73,Head,51.22,5.0020500205002,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6292914 CANINS Matteo,47,Nordica,51.23,5.022550225502246,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422873 GRAHL-MADSEN Hans,27,Van Deer,51.27,5.104551045510459,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422893 BRAEKKEN Theodor,58,Atomic,51.29,5.145551455514551,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,511902 ZENHAEUSERN Ramon,29,Voelkl,51.38,5.330053300533008,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,423039 KVAEL Elias Hartford,55,Head,51.63,5.842558425584258,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6294499 SARACCO Edoardo,39,Head,51.75,6.088560885608854,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,104697 WALLACE Liam,57,Rossignol,51.79,6.170561705617051,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422767 SOEVIK Christian Oliveira,66,Head,52.01,6.621566215662149,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,40676 HEAYDON Henry,75,Fischer,52.58,7.790077900779002,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,380401 LJUTIC Tvrtko,62,Atomic,52.58,7.790077900779002,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54233 LEITGEB Richard,67,Salomon,53.53,9.73759737597376,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,180890 SIRVIO Salomo,74,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,481932 MOSESOV Gleb,72,Fischer,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6190628 ANGUENOT Leo,71,Rossignol,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,20463 CORNELLA GUITART Xavier,70,,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,430633 JASICZEK Michal,69,Nordica,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,422951 LUNDER Peder,68,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,92776 ZLATKOV Kalin,65,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,512396 LUETOLF Joel,64,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6294327 BARBERA Corrado,61,Dynastar,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54766 HEINE Oscar,60,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,380361 RODES Istok,59,Voelkl,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54348 PERTL Adrian,56,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,40656 MCADAM Hugh,54,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,202908 HIMMELSBACH Fabian,53,Fischer,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,492197 GARAY FERNANDEZ Aingeru,51,Rossignol,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6534291 PALMQUIST Jevin,46,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6300464 KOYAMA Yohei,44,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6301077 AIHARA Shiro,43,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,502691 WISSTING Gustav,42,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6533230 PUCKETT Cooper,41,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,6190909 DESGRIPPES Hugo,40,Dynastar,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,491879 SALARICH BAUCELLS Joaquim,37,Nordica,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,60261 MAES Sam,35,Voelkl,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,180889 POHJOLAINEN Jesper,34,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,54252 RASCHNER Dominik,26,Fischer,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,221236 TAYLOR Laurie,18,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r1,2027,Madonna di Campiglio,M,SL,race,1,180919 HALLBERG Eduard,7,Fischer,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,54447 RUELAND Simon,31,Fischer,51.41,0.0,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6190403 NOEL Clement,2,Dynastar,51.62,0.4084808403034446,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,512203 NEF Tanguy,11,Atomic,51.65,0.4668352460610815,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6190543 RASSAT Paco,6,Head,51.69,0.5446411204045928,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,422732 MCGRATH Atle Lie,5,Head,51.76,0.680801400505741,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,422729 PINHEIRO BRAATHEN Lucas,4,Atomic,51.79,0.739155806263378,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,221223 MAJOR Billy,28,Head,51.81,0.7780587434351405,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,92720 POPOV Albert,22,Nordica,51.9,0.9531219607080373,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,511996 YULE Daniel,17,Atomic,51.96,1.0698307722233111,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,54630 STURM Joshua,20,Atomic,52.22,1.5755689554561414,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,502617 AX SWARTZ Fabian,10,Van Deer,52.3,1.731180704143164,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6293776 PIZIO Alessandro,50,,52.43,1.984049795759586,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,422304 KRISTOFFERSEN Henrik,1,Head,52.44,2.0035012643454606,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,54093 STROLZ Johannes,24,Head,52.5,2.1202100758607343,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,60253 MARCHANT Armand,13,Head,52.53,2.178564481618371,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,202451 STRASSER Linus,9,Head,52.57,2.2563703559618826,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,422899 SANDVIK Oscar Andreas,21,Rossignol,52.59,2.295273293133645,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6191340 AZZOLIN Antoine,32,Dynastar,52.72,2.548142384750053,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6191203 AULNETTE Auguste,23,Salomon,52.75,2.6064967905076903,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6293171 VINATZER Alex,8,Atomic,52.77,2.6453997276794525,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6533474 PALAMARAS Nickco,52,Atomic,53.23,3.5401672826298394,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,54170 MATT Michael,12,Blizzard,53.25,3.579070219801602,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,512466 MAECHLER Reto,63,Head,53.46,3.9875510601050466,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6190558 AMIEZ Steven,16,Rossignol,55.39,7.741684497179545,0,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,502433 HANSSON William,45,Rossignol,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6532592 RITCHIE Benjamin,33,Head,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,6532163 SEYMOUR Jett,30,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,54444 GSTREIN Fabio,15,Atomic,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,193967 MUFFAT-JEANDET Victor,14,Salomon,,,1,2026-12-23,131715
+2027_MadonnadiCampiglio_M_SL,2027_MadonnadiCampiglio_M_SL_r2,2027,Madonna di Campiglio,M,SL,race,2,512182 MEILLARD Loic,3,Rossignol,,,1,2026-12-23,131715
