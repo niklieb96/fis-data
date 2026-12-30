@@ -1,7 +1,16 @@
 {
- "ran_at": "2026-12-29T13:25+00:00",
+ "ran_at": "2026-12-30T00:03+00:00",
  "season": 2027,
  "races_with_results": 27,
  "result_rows": 2815,
- "upcoming": []
+ "upcoming": [
+  {
+   "key": "2027_KranjskaGora_M_GS_2027-01-02",
+   "date": "2027-01-02",
+   "venue": "Kranjska Gora",
+   "gender": "M",
+   "discipline": "GS",
+   "starters": 0
+  }
+ ]
 }
