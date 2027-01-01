@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-31T23:58+00:00",
+ "ran_at": "2027-01-01T13:30+00:00",
  "season": 2027,
  "races_with_results": 27,
  "result_rows": 2815,
@@ -18,6 +18,14 @@
    "venue": "Kranjska Gora",
    "gender": "M",
    "discipline": "SL",
+   "starters": 0
+  },
+  {
+   "key": "2027_Flachau_W_GS_2027-01-04",
+   "date": "2027-01-04",
+   "venue": "Flachau",
+   "gender": "W",
+   "discipline": "GS",
    "starters": 0
   }
  ]
