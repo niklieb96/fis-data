@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T00:25+00:00",
+ "ran_at": "2027-01-02T12:01+00:00",
  "season": 2027,
  "races_with_results": 27,
  "result_rows": 2815,
@@ -10,7 +10,7 @@
    "venue": "Kranjska Gora",
    "gender": "M",
    "discipline": "GS",
-   "starters": 69
+   "starters": 30
   },
   {
    "key": "2027_KranjskaGora_M_SL_2027-01-03",
